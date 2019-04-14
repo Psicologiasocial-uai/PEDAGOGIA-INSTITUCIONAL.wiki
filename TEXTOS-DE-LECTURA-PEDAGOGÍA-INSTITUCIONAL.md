@@ -124,7 +124,7 @@ https://drive.google.com/file/d/0B19DiUm_RbA8a1lSZWpuRGNjOEk/view?usp=sharing
 ACERCA DE LOS MODELOS. LIC. MARTA LOVAZZANO
 https://drive.google.com/file/d/0B19DiUm_RbA8Z2ljNzV5OFVFQlU/view?usp=sharing
 
-LINKS A ALGUNOS TEXTOS DE PEDAGOGÍA INSTITUCIONAL
+LINKS DE ALGUNOS TEXTOS DE PEDAGOGÍA INSTITUCIONAL
 https://drive.google.com/file/d/0B19DiUm_RbA8WUNKRDBNR3ZpbFk/view?usp=sharing
 
 
