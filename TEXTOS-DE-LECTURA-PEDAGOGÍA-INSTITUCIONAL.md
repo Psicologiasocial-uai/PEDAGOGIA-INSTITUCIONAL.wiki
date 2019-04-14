@@ -24,7 +24,7 @@ https://drive.google.com/file/d/0B19DiUm_RbA8Z2ljNzV5OFVFQlU/view?usp=sharing
 LA NOVELA CLÍNICA PSICOANALÍTICA- ULLOA. (pp.226/256). Capítulo 3- Instituciones de la Crueldad.
 https://drive.google.com/file/d/0B19DiUm_RbA8MUFtNXZzODJNNnM/view?usp=sharing
 
-POWER DE LIDIA FERNÁNDEZ- Que acompaña la lectura.
+POWER POINT DE LIDIA FERNÁNDEZ- Que acompaña la lectura.
 https://drive.google.com/file/d/0B19DiUm_RbA8TXdwUm4wLW9SNzA/view?usp=sharing
 
 Link de la segunda parte del texto de Lidia Fernández
@@ -45,12 +45,6 @@ https://drive.google.com/file/d/0B19DiUm_RbA8Z2ljNzV5OFVFQlU/view?usp=sharing
 
 INSTITUCIONES EDUCATIVAS CAP 3- LIDIA FERNÁNDEZ
 https://drive.google.com/file/d/0B19DiUm_RbA8R3o1R19kLXdnZVE/view?usp=sharing
-
-SEXUALIDAD Y PODER 1, ESTHER DÍAZ
-https://drive.google.com/file/d/0B19DiUm_RbA8UHQtNzdaNUtEZ0k/view?usp=sharing
-
-SEXUALIDAD Y PODER 2, ESTHER DÍAZ
-https://drive.google.com/file/d/0B19DiUm_RbA8NGtjWkJRcVFDaTA/view?usp=sharing
 
 RIZOMA: GILLES DELEUZE
 https://drive.google.com/file/d/0B19DiUm_RbA8V0dFUDQxbnNIeGs/view?usp=sharing
